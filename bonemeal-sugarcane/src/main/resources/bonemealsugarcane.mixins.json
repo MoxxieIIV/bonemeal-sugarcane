@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.example.bonemealsugarcane.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SugarCaneBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
